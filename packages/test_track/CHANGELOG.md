@@ -1,6 +1,8 @@
 ## 0.5.0
 
 - feat: support HTTP timeouts in TestTrack by @mrtnrst in https://github.com/Betterment/test_track_dart_client/pull/73
+- feat!: `TestTrack.login` returns a `TestTrackLoginResult` (`TestTrackLoginSuccess` or `TestTrackLoginFailure`) instead of `void`.
+- feat!: `login` and `overrideVisitorId` take an optional `timeouts` parameter; classes implementing `TestTrack` must update their method signatures.
 
 **Full Changelog**: https://github.com/Betterment/test_track_dart_client/compare/v0.4.0...v0.5.0
 
